@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Система управління замовленнями</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card shadow">
+                    <div class="card-header bg-primary text-white text-center">
+                        <h1 class="mb-0"><i class="bi bi-shop"></i> Система управління замовленнями</h1>
+                        <p class="mb-0">Магазин техніки</p>
+                    </div>
+                    <div class="card-body p-5">
+                        <h3 class="text-center mb-4">Оберіть вашу роль:</h3>
+                        <div class="row g-4">
+                            <div class="col-md-4">
+                                <div class="card h-100 text-center border-primary">
+                                    <div class="card-body">
+                                        <i class="bi bi-cash-coin fs-1 text-primary mb-3"></i>
+                                        <h5 class="card-title">Касир</h5>
+                                        <p class="card-text">Створення замовлень, генерація рахунків, прийом оплати</p>
+                                        <a href="/cashier" class="btn btn-primary">Відкрити</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card h-100 text-center border-success">
+                                    <div class="card-body">
+                                        <i class="bi bi-person-check fs-1 text-success mb-3"></i>
+                                        <h5 class="card-title">Продавець-консультант</h5>
+                                        <p class="card-text">Перегляд та обробка замовлень</p>
+                                        <a href="/consultant" class="btn btn-success">Відкрити</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card h-100 text-center border-info">
+                                    <div class="card-body">
+                                        <i class="bi bi-calculator fs-1 text-info mb-3"></i>
+                                        <h5 class="card-title">Бухгалтер</h5>
+                                        <p class="card-text">Перегляд всіх замовлень з фільтрами</p>
+                                        <a href="/accountant" class="btn btn-info">Відкрити</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
